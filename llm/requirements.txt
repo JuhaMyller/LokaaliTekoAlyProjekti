@@ -1,0 +1,51 @@
+# =============================
+#  Peruskirjastot ja LLM-mallit
+# =============================
+huggingface_hub==0.19.4
+torch==2.1.2
+transformers==4.35.2
+accelerate==0.25.0
+sentencepiece
+protobuf
+safetensors
+
+# =============================
+#  Embeddings ja vektorihaku
+# =============================
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+
+# =============================
+#  Dokumenttien käsittely (PDF/DOCX/TXT)
+# =============================
+unstructured==0.11.6
+unstructured-inference==0.7.10
+pymupdf==1.20.2
+python-docx
+pdfminer.six==20221105
+pikepdf==8.12.0
+pypdf==3.17.1
+
+# =============================
+#  OCR (fallback)
+# =============================
+paddlepaddle==2.6.2
+paddleocr==2.7.0.3
+
+# =============================
+#  Hyötykirjastot
+# =============================
+numpy==1.26.4
+pandas
+tqdm
+rich
+pathlib
+nltk
+python-dotenv
+
+# =============================
+#  Kehitys ja testaus
+# =============================
+pytest
+ipython
+jupyter
